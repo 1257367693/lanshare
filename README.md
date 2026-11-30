@@ -247,7 +247,15 @@ java -cp android/build/harness com.lanshare.app.NativePauseTest android/build/te
 已修正。原因是通过 JS 主动触发了一个 `hidden` 的 `<input type=file>`，部分安卓浏览器/WebView 会退化成只提供相机。现在改为原生 `<label for>` 触发，并额外提供「选择文件」与「照片 / 视频」两个入口；安卓 APP 内也重写了文件选择回调，支持多选。
 
 **APK 需要自己编译吗？**
-是。当前环境未安装 JDK / Android SDK，无法代为编译。`android/` 是完整可构建工程，用 Android Studio 打开后 `Build → Build APK(s)` 即可，步骤见 `android/README.md`。APK 是 WebView 壳（< 1 MB），页面仍由电脑端提供，因此电脑端更新后 APP 内容自动同步。
+不需要，仓库里的 `dist/LanShare.apk` 是可直接安装的成品（debug 签名，约 75 KB）。想自己改代码再打包有两种方式：
+
+```bash
+python android/build_apk.py     # 免 Gradle：aapt2 → javac → d8 → zipalign → apksigner
+```
+
+或者用 Android Studio 打开 `android/` 后 `Build → Build APK(s)`。构建脚本只需要 JDK 17 + Android SDK（platform 34、build-tools 34），路径可通过环境变量 `JAVA_HOME` / `ANDROID_HOME` 指定，细节见 `android/README.md`。
+
+APK 本身是 WebView 壳，页面仍由电脑端提供，因此电脑端更新后 APP 内容自动同步。
 
 **手机打不开页面？**
 确认手机与电脑在**同一个 Wi-Fi**（不是手机流量），并允许 Windows 防火墙的专用网络访问；公共网络模式下系统会拦截入站 8080 端口。
