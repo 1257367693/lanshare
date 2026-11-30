@@ -1,0 +1,24 @@
+# ---- 运行时数据（用户上传的文件，绝不入库） ----
+dist/storage/
+storage/
+*.part
+
+# ---- 构建中间产物 ----
+build/
+android/build/
+android/dist/
+*.spec
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

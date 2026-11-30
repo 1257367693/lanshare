@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">局域网互传</string>
+    <string name="searching">正在搜索同一网络内的电脑…</string>
+    <string name="not_found">没找到电脑端，请确认：\n① 电脑上已打开「局域网互传」\n② 手机与电脑连的是同一个 Wi-Fi\n\n仍不行可在下方手动输入电脑页面显示的地址。</string>
+    <string name="input_hint">例如 192.168.1.12:8080</string>
+    <string name="connect">连接</string>
+    <string name="rescan">重新搜索</string>
+    <string name="pick_file">选择文件</string>
+    <string name="download_start">已开始下载：</string>
+    <string name="download_unsupported">该下载方式不被系统支持，请改用浏览器打开</string>
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+
+    <string name="host_mode">没有电脑？本机开启共享</string>
+    <string name="host_hint">开启后，另一台手机/电脑连上本机地址即可互传</string>
+    <string name="hosting">正在启动本机共享…</string>
+    <string name="host_started">共享已开启，另一台设备打开 APP 即可自动发现</string>
+    <string name="host_failed">本机共享启动失败，请检查是否连上 Wi-Fi 后重试</string>
+    <string name="host_channel">本机共享</string>
+    <string name="host_notify_title">局域网互传 · 正在共享</string>
+    <string name="host_notify_text">其他设备可打开 %1$s</string>
+</resources>
